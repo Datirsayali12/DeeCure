@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Ver
 
 ## [Unreleased]
 
+## [0.1.0-alpha.15] - 2026-12-22
+
 ### Added
 
 - **Fixes run in the background.** After **Apply**, a progress bar shows how far a fix is (for package installs and updates, apt's own percent), and **Output** shows each command and every line it prints, as it happens, with a **Copy** button. Click **Run in the background** (or press Esc) and keep using DeeCure: the fix goes on in a small card at the bottom right, which opens it again. More than one fix can run at a time, and a short message says when one ends.

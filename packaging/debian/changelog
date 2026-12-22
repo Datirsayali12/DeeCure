@@ -1,3 +1,14 @@
+deecure (0.1.0~alpha.15-1) noble; urgency=medium
+
+  * System Check: warnings and fixes for software changes that break
+    Ubuntu (system Python, desktop packages, fstab, home folder owner,
+    sudoers, software sources, snapd, DNS).
+  * Fixes run in the background with a progress bar and live output.
+  * An Update button next to the bell; the open window opens the new
+    version by itself after an update.
+
+ -- DeeCure maintainers <krisskad0@users.noreply.github.com>  Tue, 22 Dec 2026 20:36:27 +0530
+
 deecure (0.1.0~alpha.14-1) noble; urgency=medium
 
   * Docker controls: container logs, start, stop, and restart; stop,
